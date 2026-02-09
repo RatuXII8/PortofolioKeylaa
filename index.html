@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keyla Lathifathul Ahfa Yudisa | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Noto+Sans+JP:wght@400;700&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --bg-dark: #0a0a0a;
+      --surface: #1a1a1a;
+      --text-light: #f5f5f5;
+      --accent-red: #dc2626;
+      --accent-secondary: #991b1b;
+    }
+    
+    * {
+      scroll-behavior: smooth;
+    }
+    
+    .font-anime {
+      font-family: 'Bebas Neue', 'Noto Sans JP', sans-serif;
+    }
+    
+    .font-body {
+      font-family: 'Poppins', 'Noto Sans JP', sans-serif;
+    }
+    
+    .anime-gradient {
+      background: linear-gradient(135deg, #dc2626 0%, #7f1d1d 50%, #0a0a0a 100%);
+    }
+    
+    .text-gradient {
+      background: linear-gradient(90deg, #dc2626, #f87171, #dc2626);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .card-anime {
+      background: linear-gradient(145deg, #1a1a1a 0%, #0f0f0f 100%);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card-anime::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, #dc2626, transparent);
+    }
+    
+    .btn-anime {
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-anime::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s ease;
+    }
+    
+    .btn-anime:hover::before {
+      left: 100%;
+    }
+    
+    .skill-bar {
+      background: linear-gradient(90deg, #dc2626, #f87171);
+      position: relative;
+      border-radius: 9999px;
+      animation: skillLoad 1.5s ease-out forwards;
+    }
+    
+    @keyframes skillLoad {
+      from { width: 0; }
+    }
+    
+    .timeline-line {
+      background: linear-gradient(180deg, #dc2626, #7f1d1d, transparent);
+    }
+    
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .portfolio-card {
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .portfolio-card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+    
+    .portfolio-card:hover .portfolio-overlay {
+      opacity: 1;
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #dc2626;
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .circle-deco {
+      border: 2px solid rgba(220, 38, 38, 0.3);
+      border-radius: 50%;
+    }
+    
+    .kanji-watermark {
+      font-family: 'Noto Sans JP', serif;
+      font-size: 8rem;
+      opacity: 0.03;
+      position: absolute;
+      user-select: none;
+    }
+    
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+    }
+    
+    .mobile-menu.active {
+      transform: translateX(0);
+    }
+
+    .hero-illustration {
+      position: relative;
+    }
+    
+    .hero-illustration::before {
+      content: '';
+      position: absolute;
+      inset: -10px;
+      background: linear-gradient(45deg, #dc2626, transparent, #dc2626);
+      border-radius: 50%;
+      animation: rotate 8s linear infinite;
+      opacity: 0.5;
+    }
+    
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body bg-[#0a0a0a] text-[#f5f5f5] overflow-x-hidden">
+  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Header -->
+   <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/95 backdrop-blur-md border-b border-red-900/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16 md:h-20"><!-- Logo/Name -->
+      <div class="flex-shrink-0">
+       <h1 id="header-name" class="font-anime text-xl md:text-2xl lg:text-3xl tracking-wider text-gradient">Keyla Lathifathul Ahfa Yudisa</h1>
+       <p id="header-tagline" class="text-[10px] md:text-xs text-gray-400 tracking-widest">Turning imagination into reality — inspired by anime spirit.</p>
+      </div><!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8"><a href="#home" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">Home</a> <a href="#about" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">About</a> <a href="#skills" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">Skills</a> <a href="#experience" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">Experience</a> <a href="#portfolio" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">Portfolio</a> <a href="#contact" class="nav-link text-sm font-medium hover:text-red-500 transition-colors">Contact</a>
+      </nav><!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-400 hover:text-red-500 transition-colors">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu fixed top-16 right-0 w-64 h-screen bg-[#0a0a0a] border-l border-red-900/30 lg:hidden">
+     <nav class="flex flex-col p-6 space-y-4"><a href="#home" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">Home</a> <a href="#about" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">About</a> <a href="#skills" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">Skills</a> <a href="#experience" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">Experience</a> <a href="#portfolio" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">Portfolio</a> <a href="#contact" class="nav-mobile text-lg font-medium hover:text-red-500 transition-colors">Contact</a>
+     </nav>
+    </div>
+   </header><!-- Hero Section -->
+   <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"><!-- Background Elements -->
+    <div class="absolute inset-0 anime-gradient opacity-20"></div>
+    <div class="kanji-watermark top-20 left-10">
+     夢
+    </div>
+    <div class="kanji-watermark bottom-20 right-10">
+     希望
+    </div><!-- Decorative Circles -->
+    <div class="absolute top-32 right-20 w-64 h-64 circle-deco hidden md:block float-animation"></div>
+    <div class="absolute bottom-32 left-20 w-48 h-48 circle-deco hidden md:block float-animation" style="animation-delay: 1s;"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+     <div class="grid lg:grid-cols-2 gap-12 items-center"><!-- Text Content -->
+      <div class="text-center lg:text-left fade-in">
+       <div class="inline-block px-4 py-2 bg-red-900/30 rounded-full mb-6"><span class="text-red-400 text-sm font-medium">✨ Welcome to my world</span>
+       </div>
+       <h2 id="hero-name" class="font-anime text-5xl md:text-6xl lg:text-7xl xl:text-8xl tracking-wide mb-4"><span class="text-gradient">KEYLA</span><br><span class="text-white">LATHIFATHUL</span></h2>
+       <p id="hero-role" class="text-xl md:text-2xl text-red-400 font-medium mb-6 tracking-widest">SMAN 1 STUDENT</p>
+       <blockquote id="hero-quote" class="text-gray-300 text-lg md:text-xl italic mb-8 border-l-4 border-red-600 pl-4">
+        "Like an anime protagonist, I keep improving my skills and chasing my goals."
+       </blockquote>
+       <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"><a href="#portfolio" class="btn-anime px-8 py-4 bg-red-600 hover:bg-red-700 rounded-lg font-semibold text-white transition-all transform hover:scale-105"> 🎨 Lihat Portofolio </a> <a href="#contact" class="btn-anime px-8 py-4 border-2 border-red-600 hover:bg-red-600/20 rounded-lg font-semibold transition-all transform hover:scale-105"> 📩 Hubungi Saya </a>
+       </div>
+      </div><!-- Hero Illustration -->
+      <div class="flex justify-center lg:justify-end fade-in" style="animation-delay: 0.3s;">
+       <div class="hero-illustration w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full bg-gradient-to-br from-red-900/50 to-black flex items-center justify-center">
+        <svg class="w-48 h-48 md:w-56 md:h-56 lg:w-72 lg:h-72" viewbox="0 0 200 200" fill="none"><!-- Anime-style silhouette --> <circle cx="100" cy="70" r="35" fill="#dc2626" opacity="0.8" /> <path d="M60 180 Q100 100 140 180" fill="#1a1a1a" stroke="#dc2626" stroke-width="2" /> <circle cx="90" cy="65" r="5" fill="#f5f5f5" /> <circle cx="110" cy="65" r="5" fill="#f5f5f5" /> <path d="M85 80 Q100 90 115 80" stroke="#f5f5f5" stroke-width="2" fill="none" /> <!-- Hair --> <path d="M65 50 Q50 30 70 20 Q90 10 100 25 Q110 10 130 20 Q150 30 135 50" fill="#1a1a1a" stroke="#dc2626" stroke-width="1" /> <path d="M60 55 Q55 70 60 85" stroke="#dc2626" stroke-width="2" fill="none" /> <path d="M140 55 Q145 70 140 85" stroke="#dc2626" stroke-width="2" fill="none" /> <!-- Stars --> <text x="30" y="40" fill="#dc2626" font-size="20">
+          ✦
+         </text> <text x="160" y="50" fill="#f87171" font-size="16">
+          ✧
+         </text> <text x="50" y="150" fill="#f87171" font-size="14">
+          ✦
+         </text> <text x="145" y="140" fill="#dc2626" font-size="18">
+          ✧
+         </text>
+        </svg>
+       </div>
+      </div>
+     </div><!-- Scroll Indicator -->
+     <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <svg class="w-6 h-6 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="relative py-20 md:py-32">
+    <div class="kanji-watermark top-10 right-20 text-6xl">
+     私
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <h3 class="font-anime text-4xl md:text-5xl lg:text-6xl text-gradient mb-4">ABOUT ME</h3>
+      <p class="text-gray-400 text-lg">私について • Tentang Saya</p>
+     </div>
+     <div class="grid lg:grid-cols-2 gap-12 items-start"><!-- About Card -->
+      <div class="card-anime rounded-2xl p-8 md:p-10">
+       <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-red-900/50 flex items-center justify-center text-3xl">
+         🌸
+        </div>
+        <div>
+         <h4 class="font-anime text-2xl text-red-400">KEYLA LATHIFATHUL</h4>
+         <p class="text-gray-400">AHFA YUDISA</p>
+        </div>
+       </div>
+       <div class="space-y-6 text-gray-300">
+        <p class="leading-relaxed">Saya <span class="text-red-400 font-semibold">Keyla Lathifathul Ahfa Yudisa</span>, dari SMAN 1 Subang. Hobi saya <span class="text-red-400">dancing</span> dan <span class="text-red-400">menggambar</span>. Saya sangat suka dengan anime dan semua dengan nuansa Jepang.</p>
+        <div class="bg-red-900/20 rounded-lg p-4 border-l-4 border-red-500">
+         <p class="text-sm">🗣️ I could speak in <span class="text-red-400 font-semibold">Three languages</span>: Indonesian, English, and Japanese.</p>
+         <p class="text-red-400 mt-2 font-medium">日本語力の向上に全力を尽くします！</p>
+        </div>
+       </div>
+      </div><!-- Info Cards Grid -->
+      <div class="grid gap-6"><!-- Goals -->
+       <div class="card-anime rounded-xl p-6">
+        <div class="flex items-start gap-4"><span class="text-3xl">🎯</span>
+         <div>
+          <h5 class="font-anime text-xl text-red-400 mb-2">MINAT &amp; TUJUAN</h5>
+          <p class="text-gray-300 text-sm leading-relaxed">Saya sangat berminat untuk menjadi <span class="text-red-400">notaris</span> di masa depan dan bertujuan untuk mengelilingi dunia seperti <span class="text-red-400">Luffy</span>! 🏴‍☠️</p>
+         </div>
+        </div>
+       </div><!-- Education -->
+       <div class="card-anime rounded-xl p-6">
+        <div class="flex items-start gap-4"><span class="text-3xl">🏫</span>
+         <div>
+          <h5 class="font-anime text-xl text-red-400 mb-2">PENDIDIKAN</h5>
+          <p class="text-gray-300 text-sm">Saya bersekolah di <span class="text-red-400 font-semibold">SMAN 1 Subang</span></p>
+         </div>
+        </div>
+       </div><!-- Discipline -->
+       <div class="card-anime rounded-xl p-6">
+        <div class="flex items-start gap-4"><span class="text-3xl">⚡</span>
+         <div>
+          <h5 class="font-anime text-xl text-red-400 mb-2">DISIPLIN</h5>
+          <p class="text-gray-300 text-sm leading-relaxed">Saya orangnya sangat disiplin dan teratur.</p>
+          <p class="text-red-500 font-bold text-sm mt-2 animate-pulse">⚠️ SAYA TIDAK SUKA ORANG YANG TERLAMBAT!</p>
+         </div>
+        </div>
+       </div><!-- Anime Spirit -->
+       <div class="card-anime rounded-xl p-6 bg-gradient-to-r from-red-900/30 to-transparent">
+        <div class="flex items-start gap-4"><span class="text-3xl">🔥</span>
+         <div>
+          <h5 class="font-anime text-xl text-red-400 mb-2">ANIME SPIRIT</h5>
+          <p class="text-gray-300 text-sm italic">"Terus berkembang dan tidak pernah menyerah, seperti karakter anime favorit!"</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Skills Section -->
+   <section id="skills" class="relative py-20 md:py-32 bg-gradient-to-b from-[#0a0a0a] via-[#1a0a0a] to-[#0a0a0a]">
+    <div class="kanji-watermark bottom-20 left-10 text-6xl">
+     技
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <h3 class="font-anime text-4xl md:text-5xl lg:text-6xl text-gradient mb-4">SKILLS</h3>
+      <p class="text-gray-400 text-lg">スキル • Keahlian</p>
+     </div>
+     <div class="grid md:grid-cols-2 gap-12"><!-- Hard Skills -->
+      <div class="card-anime rounded-2xl p-8">
+       <div class="flex items-center gap-3 mb-8"><span class="text-3xl">💻</span>
+        <h4 class="font-anime text-2xl text-red-400">HARD SKILLS</h4>
+       </div>
+       <div class="space-y-6">
+        <div>
+         <div class="flex justify-between mb-2"><span class="font-medium">HTML</span> <span class="text-red-400">85%</span>
+         </div>
+         <div class="h-3 bg-gray-800 rounded-full overflow-hidden">
+          <div class="skill-bar h-full" style="width: 85%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="font-medium">CSS</span> <span class="text-red-400">80%</span>
+         </div>
+         <div class="h-3 bg-gray-800 rounded-full overflow-hidden">
+          <div class="skill-bar h-full" style="width: 80%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="font-medium">JavaScript</span> <span class="text-red-400">70%</span>
+         </div>
+         <div class="h-3 bg-gray-800 rounded-full overflow-hidden">
+          <div class="skill-bar h-full" style="width: 70%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="font-medium">Design</span> <span class="text-red-400">90%</span>
+         </div>
+         <div class="h-3 bg-gray-800 rounded-full overflow-hidden">
+          <div class="skill-bar h-full" style="width: 90%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="font-medium">Drawing</span> <span class="text-red-400">88%</span>
+         </div>
+         <div class="h-3 bg-gray-800 rounded-full overflow-hidden">
+          <div class="skill-bar h-full" style="width: 88%;"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Soft Skills -->
+      <div class="card-anime rounded-2xl p-8">
+       <div class="flex items-center gap-3 mb-8"><span class="text-3xl">🎭</span>
+        <h4 class="font-anime text-2xl text-red-400">SOFT SKILLS</h4>
+       </div>
+       <div class="grid grid-cols-2 gap-4">
+        <div class="bg-red-900/20 rounded-xl p-6 text-center border border-red-900/30 hover:border-red-500/50 transition-colors">
+         <div class="text-4xl mb-3">
+          💬
+         </div>
+         <h5 class="font-semibold text-red-400">Komunikasi</h5>
+         <p class="text-xs text-gray-400 mt-1">Communication</p>
+        </div>
+        <div class="bg-red-900/20 rounded-xl p-6 text-center border border-red-900/30 hover:border-red-500/50 transition-colors">
+         <div class="text-4xl mb-3">
+          🤝
+         </div>
+         <h5 class="font-semibold text-red-400">Kerja Tim</h5>
+         <p class="text-xs text-gray-400 mt-1">Teamwork</p>
+        </div>
+        <div class="bg-red-900/20 rounded-xl p-6 text-center border border-red-900/30 hover:border-red-500/50 transition-colors">
+         <div class="text-4xl mb-3">
+          💡
+         </div>
+         <h5 class="font-semibold text-red-400">Kreativitas</h5>
+         <p class="text-xs text-gray-400 mt-1">Creativity</p>
+        </div>
+        <div class="bg-red-900/20 rounded-xl p-6 text-center border border-red-900/30 hover:border-red-500/50 transition-colors">
+         <div class="text-4xl mb-3">
+          ⏰
+         </div>
+         <h5 class="font-semibold text-red-400">Manajemen Waktu</h5>
+         <p class="text-xs text-gray-400 mt-1">Time Management</p>
+        </div>
+        <div class="bg-red-900/20 rounded-xl p-6 text-center border border-red-900/30 hover:border-red-500/50 transition-colors col-span-2">
+         <div class="text-4xl mb-3">
+          🗣️
+         </div>
+         <h5 class="font-semibold text-red-400">Trilingual</h5>
+         <p class="text-xs text-gray-400 mt-1">Indonesian • English • 日本語</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Experience Section -->
+   <section id="experience" class="relative py-20 md:py-32">
+    <div class="kanji-watermark top-20 right-10 text-6xl">
+     経験
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <h3 class="font-anime text-4xl md:text-5xl lg:text-6xl text-gradient mb-4">EXPERIENCE</h3>
+      <p class="text-gray-400 text-lg">経験 • Pengalaman</p>
+     </div><!-- Timeline -->
+     <div class="relative max-w-3xl mx-auto"><!-- Timeline Line -->
+      <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 timeline-line transform md:-translate-x-1/2"></div><!-- Timeline Item 1 -->
+      <div class="relative flex items-start mb-12 md:mb-16">
+       <div class="hidden md:block w-1/2 pr-12 text-right">
+        <div class="card-anime rounded-xl p-6">
+         <div class="text-red-400 font-anime text-lg mb-2">
+          📚 CHAPTER 1
+         </div>
+         <h5 class="font-bold text-xl mb-2">Masuk SMAN 1 Subang</h5>
+         <p class="text-gray-400 text-sm">Memulai perjalanan baru di SMA, siap menghadapi tantangan!</p><span class="inline-block mt-3 px-3 py-1 bg-red-900/30 rounded-full text-xs text-red-400">Kelas 10</span>
+        </div>
+       </div><!-- Timeline Dot -->
+       <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-red-600 rounded-full border-4 border-[#0a0a0a] transform md:-translate-x-1/2 z-10"></div><!-- Mobile Card -->
+       <div class="md:hidden ml-12 card-anime rounded-xl p-6 w-full">
+        <div class="text-red-400 font-anime text-lg mb-2">
+         📚 CHAPTER 1
+        </div>
+        <h5 class="font-bold text-xl mb-2">Masuk SMAN 1 Subang</h5>
+        <p class="text-gray-400 text-sm">Memulai perjalanan baru di SMA!</p><span class="inline-block mt-3 px-3 py-1 bg-red-900/30 rounded-full text-xs text-red-400">Kelas 10</span>
+       </div>
+       <div class="hidden md:block w-1/2 pl-12"></div>
+      </div><!-- Timeline Item 2 -->
+      <div class="relative flex items-start mb-12 md:mb-16">
+       <div class="hidden md:block w-1/2 pr-12"></div><!-- Timeline Dot -->
+       <div class="absolute left-4 md:left-1/2 w-4 h-4 bg-red-600 rounded-full border-4 border-[#0a0a0a] transform md:-translate-x-1/2 z-10"></div>
+       <div class="md:w-1/2 ml-12 md:ml-0 md:pl-12 w-full">
+        <div class="card-anime rounded-xl p-6 bg-gradient-to-r from-red-900/30 to-transparent">
+         <div class="text-red-400 font-anime text-lg mb-2">
+          🎌 CHAPTER 2
+         </div>
+         <h5 class="font-bold text-xl mb-2">Volunteer OSIS</h5>
+         <p class="text-gray-400 text-sm">Bergabung sebagai volunteer OSIS, berkontribusi untuk sekolah dan mengembangkan jiwa kepemimpinan!</p><span class="inline-block mt-3 px-3 py-1 bg-red-900/30 rounded-full text-xs text-red-400">Kelas 11</span>
+        </div>
+       </div>
+      </div><!-- Timeline Item 3 - Current -->
+      <div class="relative flex items-start">
+       <div class="hidden md:block w-1/2 pr-12 text-right">
+        <div class="card-anime rounded-xl p-6 border-2 border-red-500/50">
+         <div class="text-red-400 font-anime text-lg mb-2">
+          🚀 CURRENT ARC
+         </div>
+         <h5 class="font-bold text-xl mb-2">Terus Berkembang!</h5>
+         <p class="text-gray-400 text-sm">Seperti protagonis anime, perjalanan masih panjang. The adventure continues...</p><span class="inline-block mt-3 px-3 py-1 bg-red-600 rounded-full text-xs text-white animate-pulse">NOW</span>
+        </div>
+       </div><!-- Timeline Dot -->
+       <div class="absolute left-4 md:left-1/2 w-6 h-6 bg-red-600 rounded-full border-4 border-[#0a0a0a] transform md:-translate-x-1/2 z-10 animate-pulse"></div><!-- Mobile Card -->
+       <div class="md:hidden ml-12 card-anime rounded-xl p-6 border-2 border-red-500/50 w-full">
+        <div class="text-red-400 font-anime text-lg mb-2">
+         🚀 CURRENT ARC
+        </div>
+        <h5 class="font-bold text-xl mb-2">Terus Berkembang!</h5>
+        <p class="text-gray-400 text-sm">The adventure continues...</p><span class="inline-block mt-3 px-3 py-1 bg-red-600 rounded-full text-xs text-white animate-pulse">NOW</span>
+       </div>
+       <div class="hidden md:block w-1/2 pl-12"></div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Portfolio Section -->
+   <section id="portfolio" class="relative py-20 md:py-32 bg-gradient-to-b from-[#0a0a0a] via-[#0f0505] to-[#0a0a0a]">
+    <div class="kanji-watermark top-10 left-20 text-6xl">
+     作品
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <h3 class="font-anime text-4xl md:text-5xl lg:text-6xl text-gradient mb-4">PORTFOLIO</h3>
+      <p class="text-gray-400 text-lg">作品集 • Portofolio</p>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"><!-- Portfolio Item 1 -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group">
+       <div class="relative h-48 bg-gradient-to-br from-red-900 to-red-950 flex items-center justify-center"><span class="text-6xl">🎨</span>
+        <div class="portfolio-overlay absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+         <h5 class="font-anime text-xl text-red-400 mb-2">Artwork Collection</h5>
+         <p class="text-sm text-gray-300 mb-4 px-4 text-center">Koleksi gambar dan ilustrasi anime-style</p><button class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors"> Lihat Detail </button>
+        </div>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-red-400 mb-2">Digital Art</h5>
+        <p class="text-gray-400 text-sm">Ilustrasi &amp; Drawing</p>
+       </div>
+      </div><!-- Portfolio Item 2 -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group">
+       <div class="relative h-48 bg-gradient-to-br from-red-800 to-black flex items-center justify-center"><span class="text-6xl">💃</span>
+        <div class="portfolio-overlay absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+         <h5 class="font-anime text-xl text-red-400 mb-2">Dance Performance</h5>
+         <p class="text-sm text-gray-300 mb-4 px-4 text-center">Video performance dan koreografi</p><button class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors"> Lihat Detail </button>
+        </div>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-red-400 mb-2">Dance Videos</h5>
+        <p class="text-gray-400 text-sm">Choreography &amp; Performance</p>
+       </div>
+      </div><!-- Portfolio Item 3 -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group">
+       <div class="relative h-48 bg-gradient-to-br from-red-700 to-red-950 flex items-center justify-center"><span class="text-6xl">🌐</span>
+        <div class="portfolio-overlay absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+         <h5 class="font-anime text-xl text-red-400 mb-2">Web Projects</h5>
+         <p class="text-sm text-gray-300 mb-4 px-4 text-center">Website dan projek web development</p><button class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors"> Lihat Detail </button>
+        </div>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-red-400 mb-2">Web Design</h5>
+        <p class="text-gray-400 text-sm">HTML, CSS, JavaScript</p>
+       </div>
+      </div><!-- Portfolio Item 4 -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group">
+       <div class="relative h-48 bg-gradient-to-br from-red-950 to-black flex items-center justify-center"><span class="text-6xl">📝</span>
+        <div class="portfolio-overlay absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+         <h5 class="font-anime text-xl text-red-400 mb-2">OSIS Projects</h5>
+         <p class="text-sm text-gray-300 mb-4 px-4 text-center">Dokumentasi kegiatan volunteer</p><button class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors"> Lihat Detail </button>
+        </div>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-red-400 mb-2">Organization</h5>
+        <p class="text-gray-400 text-sm">OSIS Activities</p>
+       </div>
+      </div><!-- Portfolio Item 5 -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group">
+       <div class="relative h-48 bg-gradient-to-br from-red-900 to-red-800 flex items-center justify-center"><span class="text-6xl">🎌</span>
+        <div class="portfolio-overlay absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+         <h5 class="font-anime text-xl text-red-400 mb-2">Japanese Studies</h5>
+         <p class="text-sm text-gray-300 mb-4 px-4 text-center">Belajar bahasa dan budaya Jepang</p><button class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-700 transition-colors"> Lihat Detail </button>
+        </div>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-red-400 mb-2">Language</h5>
+        <p class="text-gray-400 text-sm">日本語学習</p>
+       </div>
+      </div><!-- Portfolio Item 6 - Coming Soon -->
+      <div class="portfolio-card card-anime rounded-2xl overflow-hidden group opacity-60">
+       <div class="relative h-48 bg-gradient-to-br from-gray-900 to-black flex items-center justify-center"><span class="text-6xl">✨</span>
+       </div>
+       <div class="p-6">
+        <h5 class="font-anime text-xl text-gray-500 mb-2">Coming Soon</h5>
+        <p class="text-gray-600 text-sm">More projects loading...</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="relative py-20 md:py-32">
+    <div class="kanji-watermark bottom-10 right-20 text-6xl">
+     連絡
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <h3 class="font-anime text-4xl md:text-5xl lg:text-6xl text-gradient mb-4">CONTACT</h3>
+      <p class="text-gray-400 text-lg">お問い合わせ • Kontak</p>
+     </div>
+     <div class="card-anime rounded-3xl p-8 md:p-12">
+      <div class="text-center mb-12">
+       <blockquote class="text-2xl md:text-3xl font-anime text-gradient italic mb-6">
+        "Let's start our next arc together."
+       </blockquote>
+       <p class="text-gray-400">Mari berkolaborasi dan membuat sesuatu yang luar biasa!</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6"><!-- Email --> <a href="mailto:laylafoxy404@gmail.com" class="flex items-center gap-4 p-6 bg-red-900/20 rounded-xl border border-red-900/30 hover:border-red-500/50 transition-all group">
+        <div class="w-14 h-14 bg-red-900/50 rounded-full flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+         📧
+        </div>
+        <div>
+         <h5 class="font-semibold text-red-400">Email</h5>
+         <p id="contact-email" class="text-gray-300 text-sm">laylafoxy404@gmail.com</p>
+        </div></a> <!-- Instagram --> <a href="https://instagram.com/laylouvv" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-6 bg-red-900/20 rounded-xl border border-red-900/30 hover:border-red-500/50 transition-all group">
+        <div class="w-14 h-14 bg-red-900/50 rounded-full flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+         📸
+        </div>
+        <div>
+         <h5 class="font-semibold text-red-400">Instagram</h5>
+         <p id="contact-instagram" class="text-gray-300 text-sm">@laylouvv</p>
+        </div></a>
+      </div><!-- Contact Form -->
+      <form id="contact-form" class="mt-10 space-y-6">
+       <div class="grid md:grid-cols-2 gap-6">
+        <div><label for="name" class="block text-sm font-medium text-gray-300 mb-2">Nama</label> <input type="text" id="name" name="name" placeholder="Nama kamu" class="w-full px-4 py-3 bg-[#1a1a1a] border border-red-900/30 rounded-lg focus:border-red-500 focus:outline-none transition-colors text-white placeholder-gray-500">
+        </div>
+        <div><label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label> <input type="email" id="email" name="email" placeholder="email@example.com" class="w-full px-4 py-3 bg-[#1a1a1a] border border-red-900/30 rounded-lg focus:border-red-500 focus:outline-none transition-colors text-white placeholder-gray-500">
+        </div>
+       </div>
+       <div><label for="message" class="block text-sm font-medium text-gray-300 mb-2">Pesan</label> <textarea id="message" name="message" rows="4" placeholder="Tulis pesan kamu di sini..." class="w-full px-4 py-3 bg-[#1a1a1a] border border-red-900/30 rounded-lg focus:border-red-500 focus:outline-none transition-colors text-white placeholder-gray-500 resize-none"></textarea>
+       </div><button type="submit" class="btn-anime w-full py-4 bg-red-600 hover:bg-red-700 rounded-lg font-semibold text-white transition-all transform hover:scale-[1.02]"> ✉️ Kirim Pesan </button>
+      </form>
+      <div id="form-message" class="hidden mt-4 p-4 rounded-lg text-center"></div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="border-t border-red-900/30 py-8 bg-[#050505]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+       <p class="font-anime text-xl text-gradient">Keyla Lathifathul Ahfa Yudisa</p>
+       <p class="text-gray-500 text-sm mt-1">© 2026 — All rights reserved</p>
+      </div>
+      <div class="flex items-center gap-6"><a href="mailto:laylafoxy404@gmail.com" class="w-10 h-10 bg-red-900/30 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors"> <span class="text-lg">📧</span> </a> <a href="https://instagram.com/laylouvv" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-red-900/30 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors"> <span class="text-lg">📸</span> </a>
+      </div>
+      <div class="text-center md:text-right">
+       <p class="text-gray-500 text-sm italic">"Dream it. Believe it. Achieve it."</p>
+       <p class="text-red-400 text-xs mt-1">夢を追い続けろ ✨</p>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      owner_name: "Keyla Lathifathul Ahfa Yudisa",
+      tagline: "Turning imagination into reality — inspired by anime spirit.",
+      hero_role: "SMAN 1 STUDENT",
+      hero_quote: "Like an anime protagonist, I keep improving my skills and chasing my goals.",
+      email: "laylafoxy404@gmail.com",
+      instagram: "@laylouvv",
+      background_color: "#0a0a0a",
+      surface_color: "#1a1a1a",
+      text_color: "#f5f5f5",
+      primary_action_color: "#dc2626",
+      secondary_action_color: "#991b1b"
+    };
+
+    let config = { ...defaultConfig };
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('.nav-mobile').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // Smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Contact form handling
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formMessage = document.getElementById('form-message');
+      formMessage.classList.remove('hidden');
+      formMessage.className = 'mt-4 p-4 rounded-lg text-center bg-green-900/30 border border-green-500/50 text-green-400';
+      formMessage.innerHTML = '✅ Pesan berhasil dikirim! Terima kasih telah menghubungi.';
+      this.reset();
+      
+      setTimeout(() => {
+        formMessage.classList.add('hidden');
+      }, 5000);
+    });
+
+    // Intersection Observer for animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Update UI based on config
+    async function onConfigChange(cfg) {
+      config = { ...defaultConfig, ...cfg };
+      
+      // Update header
+      document.getElementById('header-name').textContent = config.owner_name;
+      document.getElementById('header-tagline').textContent = config.tagline;
+      
+      // Update hero
+      document.getElementById('hero-role').textContent = config.hero_role;
+      document.getElementById('hero-quote').textContent = `"${config.hero_quote}"`;
+      
+      // Update contact
+      document.getElementById('contact-email').textContent = config.email;
+      document.getElementById('contact-instagram').textContent = config.instagram;
+      
+      // Update colors
+      document.documentElement.style.setProperty('--bg-dark', config.background_color);
+      document.documentElement.style.setProperty('--surface', config.surface_color);
+      document.documentElement.style.setProperty('--text-light', config.text_color);
+      document.documentElement.style.setProperty('--accent-red', config.primary_action_color);
+      document.documentElement.style.setProperty('--accent-secondary', config.secondary_action_color);
+    }
+
+    // Map to capabilities for color/font editing
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [
+          {
+            get: () => cfg.background_color || defaultConfig.background_color,
+            set: (value) => {
+              cfg.background_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ background_color: value });
+            }
+          },
+          {
+            get: () => cfg.surface_color || defaultConfig.surface_color,
+            set: (value) => {
+              cfg.surface_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ surface_color: value });
+            }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (value) => {
+              cfg.text_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => cfg.primary_action_color || defaultConfig.primary_action_color,
+            set: (value) => {
+              cfg.primary_action_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ primary_action_color: value });
+            }
+          },
+          {
+            get: () => cfg.secondary_action_color || defaultConfig.secondary_action_color,
+            set: (value) => {
+              cfg.secondary_action_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ secondary_action_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    // Map to edit panel values
+    function mapToEditPanelValues(cfg) {
+      return new Map([
+        ["owner_name", cfg.owner_name || defaultConfig.owner_name],
+        ["tagline", cfg.tagline || defaultConfig.tagline],
+        ["hero_role", cfg.hero_role || defaultConfig.hero_role],
+        ["hero_quote", cfg.hero_quote || defaultConfig.hero_quote],
+        ["email", cfg.email || defaultConfig.email],
+        ["instagram", cfg.instagram || defaultConfig.instagram]
+      ]);
+    }
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    } else {
+      onConfigChange(defaultConfig);
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9cafee9a24304100',t:'MTc3MDYwNDA5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
